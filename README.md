@@ -290,4 +290,6 @@ Questions sourced from the [Ditectrev AWS DVA-C02 Practice Tests](https://github
 
 ## License
 
-MIT
+The code is under the [MIT licence](LICENSE).
+
+The questions are not covered: `src/data/questions.json` comes from Ditectrev, and it and any other dataset stay under their authors' terms.
